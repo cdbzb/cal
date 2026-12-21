@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Statement</title>
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f6f7f5; --ink: #1d2622; --soft: #5b6761; --line: #d5dbd7;
+  --accent: #1f6b52; --track: #dfe5e1; --warn: #9a3b1c;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #141a17; --ink: #e6ebe8; --soft: #9caaa3; --line: #2e3833;
+          --accent: #74c7a5; --track: #2a342f; --warn: #f0a184; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-variant-numeric: tabular-nums; }
+main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+h1 { font-size: 1.05rem; font-weight: 600; margin: 0; }
+h2 { font-size: 1.15rem; font-weight: 650; margin: 0 0 .6rem; }
+p { margin: 0 0 .6rem; }
+.soft { color: var(--soft); }
+.small { font-size: .9rem; }
+.warn { color: var(--warn); font-weight: 600; }
+section { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 1.5rem; }
+.big { font-size: clamp(2.6rem, 13vw, 4rem); font-weight: 650; line-height: 1.1;
+  letter-spacing: -.02em; margin: 1.75rem 0 .35rem; }
+.next { font-size: 1.9rem; font-weight: 650; line-height: 1.2; color: var(--accent); margin: 0 0 .3rem; }
+.bar { height: .6rem; border-radius: .3rem; background: var(--track); overflow: hidden; margin: .8rem 0 .6rem; }
+.bar i { display: block; height: 100%; background: var(--accent); }
+table { width: 100%; border-collapse: collapse; }
+th { text-align: left; font-size: .85rem; font-weight: 500; color: var(--soft); }
+th, td { padding: .5rem .75rem .5rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+th:last-child, td:last-child { padding-right: 0; }
+tr:last-child td { border-bottom: 0; }
+.n { text-align: right; white-space: nowrap; }
+.total td { font-weight: 650; border-top: 1px solid var(--ink); }
+dl { display: grid; grid-template-columns: minmax(7rem, auto) 1fr; gap: .5rem 1.25rem; margin: 0; }
+dt { color: var(--soft); } dd { margin: 0; }
+</style>
+</head>
+<body>
+<main id="page"><p id="msg">Opening…</p></main>
+<script>
+// The statement is AES-256-GCM encrypted. The key is the part of the link
+// after "#", which browsers never send to the server.
+const DATA = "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";
+const bytes = s => Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), c => c.charCodeAt(0));
+async function open_() {
+  const page = document.getElementById("page");
+  const say = t => { page.innerHTML = '<p id="msg"></p>'; page.firstChild.textContent = t; };
+  if (location.hash.length < 2) return say("This page only opens with the full link. Use the complete link you were sent, including everything after the # sign.");
+  try {
+    const raw = bytes(DATA);
+    const key = await crypto.subtle.importKey("raw", bytes(location.hash.slice(1)), "AES-GCM", false, ["decrypt"]);
+    const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: raw.slice(0, 12) }, key, raw.slice(12));
+    page.innerHTML = new TextDecoder().decode(plain);
+    const asof = page.querySelector("[data-asof]");
+    const days = (Date.now() - new Date(asof.dataset.asof + "T00:00")) / 864e5;
+    if (days > 4) asof.insertAdjacentHTML("afterend", '<p class="small warn">This page hasn\u2019t updated in ' + Math.floor(days) + ' days, so recent activity may be missing.</p>');
+  } catch (e) {
+    say("This link didn\u2019t work. Check that it was copied completely, including everything after the # sign.");
+  }
+}
+addEventListener("hashchange", open_);
+open_();
+</script>
+</body>
+</html>
